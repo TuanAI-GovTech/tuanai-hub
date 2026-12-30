@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460" role="img" aria-label="Khung ảnh chân dung chờ của Tuấn AI — Khúc Văn Tuấn">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d253f"/>
+      <stop offset="55%" stop-color="#164e87"/>
+      <stop offset="100%" stop-color="#10365c"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5c065"/>
+      <stop offset="100%" stop-color="#c97a16"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="460" rx="20" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="90" x2="400" y2="90"/>
+    <line x1="0" y1="180" x2="400" y2="180"/>
+    <line x1="0" y1="270" x2="400" y2="270"/>
+    <line x1="0" y1="360" x2="400" y2="360"/>
+    <line x1="100" y1="0" x2="100" y2="460"/>
+    <line x1="200" y1="0" x2="200" y2="460"/>
+    <line x1="300" y1="0" x2="300" y2="460"/>
+  </g>
+
+  <!-- Corner frame markers -->
+  <g stroke="#f5c065" stroke-width="2.5" stroke-opacity="0.7" fill="none">
+    <path d="M26 52 L26 26 L52 26"/>
+    <path d="M348 26 L374 26 L374 52"/>
+    <path d="M26 408 L26 434 L52 434"/>
+    <path d="M348 434 L374 434 L374 408"/>
+  </g>
+
+  <!-- Stylized portrait silhouette + monogram emblem -->
+  <circle cx="200" cy="182" r="82" fill="#0b1f35" fill-opacity="0.55" stroke="url(#ringGrad)" stroke-width="3"/>
+  <circle cx="200" cy="158" r="28" fill="#dbe8f6" fill-opacity="0.9"/>
+  <path d="M148 232 C152 198, 248 198, 252 232" fill="#dbe8f6" fill-opacity="0.9"/>
+
+  <!-- Monogram badge -->
+  <rect x="140" y="286" width="120" height="34" rx="17" fill="#f5c065" fill-opacity="0.16" stroke="#f5c065" stroke-opacity="0.75" stroke-width="1.2"/>
+  <text x="200" y="308" text-anchor="middle" fill="#fde5b4" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">TUẤN AI · KTV</text>
+
+  <!-- Placeholder instruction text -->
+  <text x="200" y="356" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Khung ảnh chân dung chờ</text>
+  <text x="200" y="382" text-anchor="middle" fill="#c7daee" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Đặt ảnh chân dung của anh tại:</text>
+  <text x="200" y="403" text-anchor="middle" fill="#f5c065" font-family="Consolas, monospace" font-size="12">assets/img/tuan-ai-portrait.jpg</text>
+</svg>

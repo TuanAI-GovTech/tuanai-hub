@@ -1,0 +1,162 @@
+{
+    "manifest_version":  "1.0.0",
+    "synced_from":  "catalog.json",
+    "synced_at":  "2026-12-30",
+    "site_id":  "tuanai-hub",
+    "brand":  {
+                  "title":  "Siêu Thị Công Cụ \u0026 Tri Thức AI",
+                  "short_name":  "Tuấn AI Hub",
+                  "author":  "Tuấn AI — Khúc Văn Tuấn (Tuấn KTV)",
+                  "short_author":  "Khúc Văn Tuấn (Tuấn KTV)",
+                  "role":  "Chuyên gia Khoa học \u0026 Công nghệ, Chuyển đổi số \u0026 AI Thực chiến",
+                  "slogan":  "Từ thao tác thủ công lặp lại sang làm chủ AI nhàn thân",
+                  "footer":  "© 2026 Tuấn AI — Khúc Văn Tuấn (Tuấn KTV)",
+                  "repo_url":  "https://github.com/TuanAI-GovTech/tuanai-hub",
+                  "pages_url":  "https://tuanai-govtech.github.io/tuanai-hub/",
+                  "portrait_path":  "assets/img/portrait-placeholder.svg",
+                  "community":  {
+                                    "zalo_label":  "Tham gia Nhóm Zalo",
+                                    "zalo_url":  "https://zalo.me/g/yhlzsb501",
+                                    "facebook_label":  "Tuấn AI-Công nghệ và chuyển đổi số",
+                                    "facebook_url":  "https://www.facebook.com/search/pages/?q=Tu%E1%BA%A5n%20AI-C%C3%B4ng%20ngh%E1%BB%87%20v%C3%A0%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20s%E1%BB%91"
+                                }
+              },
+    "summary":  {
+                    "total_tools":  6,
+                    "by_nhom":  {
+                                    "Khởi đầu \u0026 Tư duy AI":  1,
+                                    "Nội dung \u0026 Video AI":  1,
+                                    "Hành chính \u0026 Công vụ":  1,
+                                    "Prompt \u0026 Tự động hóa":  2,
+                                    "Đào tạo \u0026 Chia sẻ":  1
+                                },
+                    "by_che_do":  {
+                                      "Học nhanh 15 phút":  1,
+                                      "Quy trình CPU-only":  1,
+                                      "Rà soát chuẩn mực":  1,
+                                      "Copy 1 chạm":  1,
+                                      "Trợ lý cá nhân hóa":  1,
+                                      "Soạn giáo án nhanh":  1
+                                  },
+                    "by_tang":  {
+                                    "Tầng 1 · Nền tảng":  1,
+                                    "Tầng 2 · Thực chiến":  3,
+                                    "Tầng 3 · Hệ thống hóa":  2
+                                }
+                },
+    "core_files":  [
+                       "index.html",
+                       "catalog.json",
+                       "CATALOG.md",
+                       "CATALOG_AI_INDEX.md",
+                       "MANIFEST_TONG.json",
+                       "assets/css/styles.css",
+                       "assets/js/app.js",
+                       "assets/js/catalog-fallback.js",
+                       "Xem_Web_Cua_Toi.bat",
+                       "Dua_Web_Len_Mang.bat"
+                   ],
+    "security_policy":  {
+                            "public_safe_only":  true,
+                            "blocked_folder":  "KTCS_BI_MAT_CA_NHAN/",
+                            "max_media_size_mb":  25,
+                            "secret_scan_on_publish":  true
+                        },
+    "tools_index":  [
+                        {
+                            "order":  1,
+                            "code":  "TA-01",
+                            "id":  "cam-nang-bat-dau-ai",
+                            "name":  "Cẩm nang bắt đầu AI cho người đi làm",
+                            "nhom":  "Khởi đầu \u0026 Tư duy AI",
+                            "che_do":  "Học nhanh 15 phút",
+                            "tang":  "Tầng 1 · Nền tảng",
+                            "tags":  [
+                                         "người mới",
+                                         "lộ trình 7 ngày",
+                                         "làm việc nhàn thân",
+                                         "cẩm nang"
+                                     ]
+                        },
+                        {
+                            "order":  2,
+                            "code":  "TA-02",
+                            "id":  "reels-dub-studio-pro-cpu",
+                            "name":  "Quy trình Reels \u0026 Dub Studio Pro CPU-only",
+                            "nhom":  "Nội dung \u0026 Video AI",
+                            "che_do":  "Quy trình CPU-only",
+                            "tang":  "Tầng 2 · Thực chiến",
+                            "tags":  [
+                                         "reels",
+                                         "video ngắn",
+                                         "lồng tiếng",
+                                         "cpu-only",
+                                         "dub studio"
+                                     ]
+                        },
+                        {
+                            "order":  3,
+                            "code":  "TA-03",
+                            "id":  "tro-ly-ra-soat-van-ban-nd30",
+                            "name":  "Trợ lý rà soát văn bản hành chính NĐ30",
+                            "nhom":  "Hành chính \u0026 Công vụ",
+                            "che_do":  "Rà soát chuẩn mực",
+                            "tang":  "Tầng 2 · Thực chiến",
+                            "tags":  [
+                                         "nghị định 30",
+                                         "nd30",
+                                         "văn bản hành chính",
+                                         "công văn",
+                                         "rà soát"
+                                     ]
+                        },
+                        {
+                            "order":  4,
+                            "code":  "TA-04",
+                            "id":  "bo-prompt-skill-gemini-thuc-chien",
+                            "name":  "Bộ Prompt \u0026 Skill Gemini thực chiến",
+                            "nhom":  "Prompt \u0026 Tự động hóa",
+                            "che_do":  "Copy 1 chạm",
+                            "tang":  "Tầng 2 · Thực chiến",
+                            "tags":  [
+                                         "gemini",
+                                         "prompt",
+                                         "skill",
+                                         "gem",
+                                         "tự động hóa"
+                                     ]
+                        },
+                        {
+                            "order":  5,
+                            "code":  "TA-05",
+                            "id":  "tro-ly-kho-bau-ai",
+                            "name":  "Trợ lý Kho báu AI",
+                            "nhom":  "Prompt \u0026 Tự động hóa",
+                            "che_do":  "Trợ lý cá nhân hóa",
+                            "tang":  "Tầng 3 · Hệ thống hóa",
+                            "tags":  [
+                                         "kho báu ai",
+                                         "quản trị tri thức",
+                                         "ghi chép",
+                                         "phân loại",
+                                         "hệ thống hóa"
+                                     ]
+                        },
+                        {
+                            "order":  6,
+                            "code":  "TA-06",
+                            "id":  "khuon-bai-giang-ai-ttt",
+                            "name":  "Khuôn bài giảng AI / Train The Trainer",
+                            "nhom":  "Đào tạo \u0026 Chia sẻ",
+                            "che_do":  "Soạn giáo án nhanh",
+                            "tang":  "Tầng 3 · Hệ thống hóa",
+                            "tags":  [
+                                         "train the trainer",
+                                         "bài giảng ai",
+                                         "giáo án",
+                                         "đào tạo",
+                                         "workshop"
+                                     ]
+                        }
+                    ]
+}

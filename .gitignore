@@ -1,0 +1,65 @@
+# =====================================================================
+# .gitignore — Tuan AI Hub (Kho Public an toan)
+# Tuyet doi khong dua du lieu bi mat, API key, hay video nang len GitHub
+# =====================================================================
+
+# 1. Thu muc bi mat ca nhan & tai lieu noi bo
+KTCS_BI_MAT_CA_NHAN/
+KTCS_BI_MAT_CA_NHAN/**
+**/KTCS_BI_MAT_CA_NHAN/
+noi-bo/
+tai-lieu-mat/
+
+# 2. Bien moi truong, khoa API, chung chi, mat khau
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*secret*.json
+*secret*.txt
+*credential*.json
+*token*.txt
+*password*.txt
+id_rsa
+id_ed25519
+
+# 3. Video va media nang (chan rui ro file >25MB; Dua_Web_Len_Mang.bat cung quet them dung luong >25MB)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.mts
+*.m2ts
+*.ts
+*.wav
+*.flac
+*.aiff
+*.psd
+*.ai
+*.prproj
+*.aep
+*.zip
+*.rar
+*.7z
+*.iso
+
+# 4. File tam he dieu hanh va trinh soan thao
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*.swp
+*.log
+.vscode/
+.idea/
+__pycache__/
